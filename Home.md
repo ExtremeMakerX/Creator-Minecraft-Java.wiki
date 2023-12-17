@@ -1,1 +1,1 @@
-Creator-Minecraft-Java (Work In Progress)
+Creator-Minecraft-Java Wiki (Work In Progress)
